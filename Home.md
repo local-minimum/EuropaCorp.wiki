@@ -25,4 +25,4 @@ Spelet bör vara strukturerat som episoder så att man kan göra klart och släp
 * Tidslösa events som är mikro-berättelser som kan funka när som i huvudberättelsen som triggas av specifika beteenden.
 * Man kanske kan betygsätta en produkt på hemsidan (när hemsidan vet vem man är) och få ett argt eller uppmuntrande mejl beroende på vad man gjort.
 * GDPR/Right to be forgotten förfarande som gör att man deletear sin save-file och kan börja om från början (måste vara väldigt tydligt att det är på allvar och inte del av spelet)
-* Webformulär på hemsidan.
+* Webformulär på hemsidan (kanske när det dyker upp en tjänst, att man kan söka den)
