@@ -10,6 +10,8 @@ Spelet tar tid, dvs du kommer att få vänta på att få mejl, och tiden i spele
 
 Kanske svara spelet (ibland) bara under office hours.
 
+Spelet bör vara strukturerat som episoder så att man kan göra klart och släppa en bit för att sedan börja jobba på nästa.
+
 # Idéer om hur man interagerar med spelet.
 * Mejla och få svar - interaktiv dialog med vissa val
 * Reklamutskick
@@ -20,3 +22,5 @@ Kanske svara spelet (ibland) bara under office hours.
 * Trasig/knasig avregistrering från nyhetsbrev
 * Chatbot på hemsidan
 * Personal som har auto-reply for dom är på semester eller liknande.
+* Tidslösa events som är mikro-berättelser som kan funka när som i huvudberättelsen som triggas av specifika beteenden.
+* Man kanske kan betygsätta en produkt på hemsidan (när hemsidan vet vem man är) och få ett argt eller uppmuntrande mejl beroende på vad man gjort.
