@@ -1,4 +1,4 @@
-Interaktiv fiktion dold bakom en webbsida, där man spelar genom att interagera med företaget. Framförallt genom att mejla olika personer.
+Interaktiv fiktion dold bakom en webbsida, där man spelar genom att interagera med personer på ett fiktivt företag.
 
 # Berättelse-/spelformat
 
