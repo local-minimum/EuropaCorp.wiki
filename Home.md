@@ -8,7 +8,7 @@ Inte mycket pussel men val för gestaltning men också en del förgreningar.
 
 Spelet tar tid, dvs du kommer att få vänta på att få mejl, och tiden i spelet går inte framåt om spelet väntar på input från dig.
 
-Kanske svara spelet (ibland) bara under office hours.
+Kanske svarar spelet (ibland) bara under office hours.
 
 Spelet bör vara strukturerat som episoder så att man kan göra klart och släppa en bit för att sedan börja jobba på nästa.
 
