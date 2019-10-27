@@ -1,1 +1,1 @@
-Idéer!
+Vilken sorts personer kan det finnas som jobbar eller på andra sätt relaterar till företaget och berättelsen?
