@@ -1,0 +1,3 @@
+EuropaCorp är bara en placeholder...
+
+...men nu kom jag på en slogan/tagline eller va man ska säga: "The Moon - not the Continent"
