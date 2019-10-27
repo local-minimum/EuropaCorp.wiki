@@ -1,3 +1,5 @@
+Jag tänker att allt huseras i olika docker-containers för det är så jag är van att tänka på saker
+
 # Hemsidan
 
 * Flask web-server
