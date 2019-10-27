@@ -1,1 +1,1 @@
-Fyll i ideer!
+Företaget har något med månen Europa att göra, men hur ser världen ut i allmänhet?
