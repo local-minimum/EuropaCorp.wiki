@@ -21,5 +21,7 @@
 * Systemd timer i python
 * Skickar brev baserat på uppdragsdatabasen / kösystemet
 
+# Övervakaren
 
+* Grafana instans för att se spelar-aktivitet var folk eventuellt fastnar etc.
 
