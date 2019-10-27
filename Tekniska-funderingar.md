@@ -20,6 +20,7 @@
 
 * Systemd timer i python
 * Skickar brev baserat på uppdragsdatabasen / kösystemet
+* *HUR* skriver vi berättelsen / vilket slags verktyg behöver vi för att det ska vara hanterbart
 
 # Övervakaren
 
