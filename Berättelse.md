@@ -39,3 +39,8 @@ Alla blir glada och spelaren får sätt att logga in på intranätet, men kommer
 
 ## episod 2: var är Olle?
 
+### start
+På intranätet
+
+### synopsis
+Få reda på vad som hände Olle. Samtidigt börjar alla anställda att referera till en som Olle.
